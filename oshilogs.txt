@@ -12,62 +12,79 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nilma =====
-[1]Nilma       |23:40:16 | 01-12-2026| login OK @mynilmaa | score=3690 rank=2178
-[1]Nilma       |23:40:16 | 01-12-2026| serverTime=2026-12-01T23:40:15.000Z local=2026-12-01T23:40:16.026Z
+[1]Nilma       |04:47:51 | 03-12-2026| login OK @mynilmaa | score=3740 rank=2160
+[1]Nilma       |04:47:51 | 03-12-2026| serverTime=2026-12-03T04:47:51.000Z local=2026-12-03T04:47:51.522Z
 --> [1]Nilma menjalankan: Claim Daily
-[1]Nilma       |23:40:17 | 01-12-2026| daily: OK +10 poin score=3700
---> [1]Nilma menjalankan: Auto All Tasks (4 pending)
-[1]Nilma       |23:40:18 | 01-12-2026| [1/4] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/mynilmaa/status/2127910075765324740
-[1]Nilma       |23:40:18 | 01-12-2026| delay 10s...
-[1]Nilma       |23:40:29 | 01-12-2026| [2/4] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/mynilmaa/status/2127910479385064366
-[1]Nilma       |23:40:29 | 01-12-2026| delay 10s...
-[1]Nilma       |23:40:41 | 01-12-2026| [3/4] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/mynilmaa/status/2127910174301573571
-[1]Nilma       |23:40:41 | 01-12-2026| delay 10s...
-[1]Nilma       |23:40:52 | 01-12-2026| [4/4] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/mynilmaa/status/2127910251404473633
-[1]Nilma       |23:40:52 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nilma       |23:40:53 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/mynilmaa/status/2127910315429647472
+[1]Nilma       |04:47:53 | 03-12-2026| daily: OK +10 poin score=3750
+--> [1]Nilma menjalankan: Auto All Tasks (12 pending)
+[1]Nilma       |04:47:55 | 03-12-2026| [1/12] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350110292609140
+[1]Nilma       |04:47:55 | 03-12-2026| delay 10s...
+[1]Nilma       |04:48:06 | 03-12-2026| [2/12] ea5cf843 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350214586732226
+[1]Nilma       |04:48:06 | 03-12-2026| delay 10s...
+[1]Nilma       |04:48:18 | 03-12-2026| [3/12] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350037198381453
+[1]Nilma       |04:48:18 | 03-12-2026| delay 10s...
+[1]Nilma       |04:48:30 | 03-12-2026| [4/12] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350030812028153
+[1]Nilma       |04:48:30 | 03-12-2026| delay 10s...
+[1]Nilma       |04:48:41 | 03-12-2026| [5/12] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350303151639786
+[1]Nilma       |04:48:41 | 03-12-2026| delay 10s...
+[1]Nilma       |04:48:53 | 03-12-2026| [6/12] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350205438279408
+[1]Nilma       |04:48:53 | 03-12-2026| delay 10s...
+[1]Nilma       |04:49:05 | 03-12-2026| [7/12] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350523017931855
+[1]Nilma       |04:49:05 | 03-12-2026| delay 10s...
+[1]Nilma       |04:49:16 | 03-12-2026| [8/12] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350475630280797
+[1]Nilma       |04:49:16 | 03-12-2026| delay 10s...
+[1]Nilma       |04:49:28 | 03-12-2026| [9/12] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350494868180621
+[1]Nilma       |04:49:28 | 03-12-2026| delay 10s...
+[1]Nilma       |04:49:40 | 03-12-2026| [10/12] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350371237149216
+[1]Nilma       |04:49:40 | 03-12-2026| delay 10s...
+[1]Nilma       |04:49:51 | 03-12-2026| [11/12] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350470899289804
+[1]Nilma       |04:49:51 | 03-12-2026| delay 10s...
+[1]Nilma       |04:50:03 | 03-12-2026| [12/12] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212831651384123 | proof=https://x.com/mynilmaa/status/2128350695526217871
+[1]Nilma       |04:50:03 | 03-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nilma       |04:50:04 | 03-12-2026| [1/1] 230fa3a0 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"230fa3a0-0f8d-4e20-89a1-9bf7ee13d48c","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128316513841230 | proof=https://x.com/mynilmaa/status/2128350614440176317
 --> [1]Nilma menjalankan: Watch Anime
-[1]Nilma       |23:40:53 | 01-12-2026| watch: semua video sudah completed
+[1]Nilma       |04:50:05 | 03-12-2026| watch: semua video sudah completed
 --> [1]Nilma menjalankan: Read Article
-[1]Nilma       |23:40:55 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Nilma       |23:40:55 | 01-12-2026| mint eligibility: {"userId":"2010532200698286081","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@mynilmaa","status":"submitted","revision":"eca317ab-4a1a-4de8-8376-bb77df1d2669"
-[1]Nilma       |23:40:55 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Nilma       |04:50:07 | 03-12-2026| news: 35/37 artikel selesai dibaca
+[1]Nilma       |04:50:08 | 03-12-2026| mint eligibility: {"userId":"2010532200698286081","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@mynilmaa","status":"submitted","revision":"eca317ab-4a1a-4de8-8376-bb77df1d2669"
+[1]Nilma       |04:50:15 | 03-12-2026| news [1/2] oshi-cashtag-on-x-2026-12: OK completed=36
+[1]Nilma       |04:50:23 | 03-12-2026| news [2/2] oshi-cashback-swap-2026-12: OK completed=37
 --> [1]Nilma menjalankan: Quiz Anime
 --> [1]Nilma menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nilma       |23:40:57 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Nilma       |23:40:57 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Nilma       |23:40:57 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nilma       |23:40:57 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nilma       |04:50:26 | 03-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nilma       |04:50:27 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Nilma       |04:50:27 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nilma       |04:50:27 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nilma menjalankan: Claim Missions
-[1]Nilma       |23:40:57 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Nilma       |23:40:57 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nilma       |23:40:57 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nilma       |04:50:27 | 03-12-2026| mission music-listens-10: sudah diklaim
+[1]Nilma       |04:50:27 | 03-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nilma       |04:50:27 | 03-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nilma menjalankan: Check Eligibility
 
 --- eligibility [1]Nilma ---
-  @mynilmaa | score=3690 rank=2178
-  tasks    [################----] 18/22
+  @mynilmaa | score=3740 rank=2160
+  tasks    [#########-----------] 9/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
   quiz     [?]
   watch    [####################] 22/17
   music    [#################---] 11/13
-  artikel  [####################] 35/35
+  artikel  [####################] 37/37
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nilma menjalankan: Read Manga
-[1]Nilma       |23:41:00 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Nilma       |04:50:30 | 03-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nilma menjalankan: Get Gift
-[1]Nilma       |23:41:01 | 01-12-2026| gift: 3/12 belum diterima
-[1]Nilma       |23:41:02 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nilma       |23:41:04 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nilma       |23:41:07 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nilma       |04:50:32 | 03-12-2026| gift: 3/12 belum diterima
+[1]Nilma       |04:50:32 | 03-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nilma       |04:50:35 | 03-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nilma       |04:50:38 | 03-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nilma menjalankan: Setup Profile
-[1]Nilma       |23:41:09 | 01-12-2026| profile: bio="https://x.com/mynilmaa" fav=kagura rewardAt=1791711862
-[1]Nilma       |23:41:09 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Nilma       |04:50:40 | 03-12-2026| profile: bio="https://x.com/mynilmaa" fav=kagura rewardAt=1791711862
+[1]Nilma       |04:50:40 | 03-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nilma menjalankan: Bind Wallet
-[1]Nilma       |23:41:10 | 01-12-2026| wallet: sudah terikat 7u7oquYujW... (solana)
+[1]Nilma       |04:50:41 | 03-12-2026| wallet: sudah terikat 7u7oquYujW... (solana)
 
 == RINGKASAN ==
-- Nilma: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nilma: daily=claimed | tasks OK 13/13 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 2 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
