@@ -12,34 +12,34 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nilma =====
-[1]Nilma       |18:46:18 | 09-12-2026| login OK @mynilmaa | score=4220 rank=1431
-[1]Nilma       |18:46:18 | 09-12-2026| serverTime=2026-12-09T18:46:18.000Z local=2026-12-09T18:46:18.616Z
+[1]Nilma       |20:43:33 | 10-12-2026| login OK @mynilmaa | score=4240 rank=1414
+[1]Nilma       |20:43:33 | 10-12-2026| serverTime=2026-12-10T20:43:33.000Z local=2026-12-10T20:43:33.620Z
 --> [1]Nilma menjalankan: Claim Daily
-[1]Nilma       |18:46:20 | 09-12-2026| daily: OK +10 poin score=4230
+[1]Nilma       |20:43:34 | 10-12-2026| daily: OK +10 poin score=4250
 --> [1]Nilma menjalankan: Auto All Tasks (1 pending)
-[1]Nilma       |18:46:22 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213050098570568 | proof=https://x.com/mynilmaa/status/2130735209892519777
-[1]Nilma       |18:46:22 | 09-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nilma       |18:46:24 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130500985705681 | proof=https://x.com/mynilmaa/status/2130735324133357086
+[1]Nilma       |20:43:35 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213086587465987 | proof=https://x.com/mynilmaa/status/2131127290758317986
+[1]Nilma       |20:43:35 | 10-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nilma       |20:43:36 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130865874659876 | proof=https://x.com/mynilmaa/status/2131127392146648572
 --> [1]Nilma menjalankan: Watch Anime
-[1]Nilma       |18:46:24 | 09-12-2026| watch: semua video sudah completed
+[1]Nilma       |20:43:37 | 10-12-2026| watch: semua video sudah completed
 --> [1]Nilma menjalankan: Read Article
-[1]Nilma       |18:46:26 | 09-12-2026| news: 38/38 artikel selesai dibaca
-[1]Nilma       |18:46:27 | 09-12-2026| mint eligibility: {"userId":"2010532200698286081","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@mynilmaa","status":"submitted","revision":"eca317ab-4a1a-4de8-8376-bb77df1d2669"
-[1]Nilma       |18:46:27 | 09-12-2026| news: semua artikel sudah dibaca
+[1]Nilma       |20:43:38 | 10-12-2026| news: 38/38 artikel selesai dibaca
+[1]Nilma       |20:43:39 | 10-12-2026| mint eligibility: {"userId":"2010532200698286081","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@mynilmaa","status":"submitted","revision":"eca317ab-4a1a-4de8-8376-bb77df1d2669"
+[1]Nilma       |20:43:39 | 10-12-2026| news: semua artikel sudah dibaca
 --> [1]Nilma menjalankan: Quiz Anime
 --> [1]Nilma menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nilma       |18:46:28 | 09-12-2026| music: kedua misi sudah tercapai, stop
-[1]Nilma       |18:46:29 | 09-12-2026| mission music-listens-10: sudah diklaim
-[1]Nilma       |18:46:29 | 09-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nilma       |18:46:29 | 09-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nilma       |20:43:40 | 10-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nilma       |20:43:40 | 10-12-2026| mission music-listens-10: sudah diklaim
+[1]Nilma       |20:43:40 | 10-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nilma       |20:43:40 | 10-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nilma menjalankan: Claim Missions
-[1]Nilma       |18:46:29 | 09-12-2026| mission music-listens-10: sudah diklaim
-[1]Nilma       |18:46:29 | 09-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nilma       |18:46:29 | 09-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nilma       |20:43:41 | 10-12-2026| mission music-listens-10: sudah diklaim
+[1]Nilma       |20:43:41 | 10-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nilma       |20:43:41 | 10-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nilma menjalankan: Check Eligibility
 
 --- eligibility [1]Nilma ---
-  @mynilmaa | score=4220 rank=1431
+  @mynilmaa | score=4240 rank=1414
   tasks    [#################---] 5/6
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -51,17 +51,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nilma menjalankan: Read Manga
-[1]Nilma       |18:46:32 | 09-12-2026| manga: 0/13 chapter belum completed
+[1]Nilma       |20:43:43 | 10-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nilma menjalankan: Get Gift
-[1]Nilma       |18:46:34 | 09-12-2026| gift: 3/12 belum diterima
-[1]Nilma       |18:46:35 | 09-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nilma       |18:46:37 | 09-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nilma       |18:46:40 | 09-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nilma       |20:43:44 | 10-12-2026| gift: 3/12 belum diterima
+[1]Nilma       |20:43:45 | 10-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nilma       |20:43:48 | 10-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nilma       |20:43:50 | 10-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nilma menjalankan: Setup Profile
-[1]Nilma       |18:46:43 | 09-12-2026| profile: bio="https://x.com/mynilmaa" fav=kagura rewardAt=1791711862
-[1]Nilma       |18:46:43 | 09-12-2026| profile: bonus sudah diklaim, skip
+[1]Nilma       |20:43:53 | 10-12-2026| profile: bio="https://x.com/mynilmaa" fav=kagura rewardAt=1791711862
+[1]Nilma       |20:43:53 | 10-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nilma menjalankan: Bind Wallet
-[1]Nilma       |18:46:43 | 09-12-2026| wallet: sudah terikat 7u7oquYujW... (solana)
+[1]Nilma       |20:43:53 | 10-12-2026| wallet: sudah terikat 7u7oquYujW... (solana)
 
 == RINGKASAN ==
 - Nilma: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
